@@ -12,6 +12,16 @@ Die Dateien einer Version können auf der jeweiligen Release-Seite unter „Asse
 
 Der Branch `main` enthält den aktuellen Entwicklungsstand. Die Releases kennzeichnen die gespeicherten Versionsstände.
 
+## Vorschaubilder – V0.2 mit Klemmdeckel
+
+### Geschlossenes Gehäuse
+
+![Geschlossenes Gehäuse mit Klemmdeckeln](Vorschau_V02_geschlossen.png)
+
+### Rastzungen der Klemmdeckel
+
+![Detailansicht der Rastzungen](Vorschau_V02_Rastzungen.png)
+
 ## Vorgesehene Komponenten
 
 - Zwei 18650-Akkuzellen in 2S-Konfiguration
