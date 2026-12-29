@@ -1,0 +1,21 @@
+STL-PRÜFPROTOKOLL V0.1 | 29.12.2026
+
+OpenSCAD 2021.01, VTK 9.3.1
+Einheiten: mm. Topologieprüfung nach STL-Export.
+
+01_Unterschale.stl                    (130.00, 114.00, 33.00) | Rand-/Nichtmanifoldkanten 0 | Körper 1 | Volumen 112608.7 mm3
+02_Akkufach_Deckel.stl                (130.00,  52.82,  3.00) | Rand-/Nichtmanifoldkanten 0 | Körper 1 | Volumen 20476.6 mm3
+03_Elektronik_Deckel.stl              (130.00,  60.82,  3.00) | Rand-/Nichtmanifoldkanten 0 | Körper 1 | Volumen 21911.8 mm3
+04_Platinentraeger.stl                (109.50,  42.00,  3.00) | Rand-/Nichtmanifoldkanten 0 | Körper 1 | Volumen 12987.5 mm3
+05_USB_Stirnplatte.stl                ( 43.50,  27.25,  2.30) | Rand-/Nichtmanifoldkanten 0 | Körper 1 | Volumen 2057.7 mm3
+06_USB_Stirnplatte_breit.stl          ( 43.50,  27.25,  2.30) | Rand-/Nichtmanifoldkanten 0 | Körper 1 | Volumen 1964.6 mm3
+07_Stirnplatte_unbearbeitet.stl       ( 43.50,  27.25,  2.30) | Rand-/Nichtmanifoldkanten 0 | Körper 1 | Volumen 2726.4 mm3
+
+CGAL-Kollisionsprüfung (volumetrische Schnittmengen):
+tray_body : keine Volumenüberschneidung [OK]
+panel_body : keine Volumenüberschneidung [OK]
+converter_body : keine Volumenüberschneidung [OK]
+converter_panel : keine Volumenüberschneidung [OK]
+holder_body : keine Volumenüberschneidung [OK]
+
+Prüfung der exportierten Geometrie, nicht des realen Druckstücks oder der elektrischen Sicherheit.
