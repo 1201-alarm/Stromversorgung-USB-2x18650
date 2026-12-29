@@ -1,0 +1,29 @@
+STL-PRÜFPROTOKOLL V0.2 | KLEMMDECKEL
+OpenSCAD 2021.01, VTK 9.3.1
+Einheiten: mm. Topologieprüfung nach STL-Export.
+
+01_Unterschale_Rasttaschen.stl        (130.00, 114.00, 33.00) | Rand-/Nichtmanifoldkanten 0 | Körper 1 | Volumen 93217.1 mm3
+02_Akkufach_Klemmdeckel.stl           (130.00,  57.02, 14.60) | Rand-/Nichtmanifoldkanten 0 | Körper 1 | Volumen 21850.4 mm3
+03_Elektronik_Klemmdeckel.stl         (130.00,  65.02, 14.60) | Rand-/Nichtmanifoldkanten 0 | Körper 1 | Volumen 23285.6 mm3
+04_Platinentraeger.stl                (109.50,  42.00,  3.00) | Rand-/Nichtmanifoldkanten 0 | Körper 1 | Volumen 12987.5 mm3
+05_USB_Stirnplatte.stl                ( 43.50,  27.25,  2.30) | Rand-/Nichtmanifoldkanten 0 | Körper 1 | Volumen 2057.7 mm3
+06_USB_Stirnplatte_breit.stl          ( 43.50,  27.25,  2.30) | Rand-/Nichtmanifoldkanten 0 | Körper 1 | Volumen 1964.6 mm3
+07_Stirnplatte_unbearbeitet.stl       ( 43.50,  27.25,  2.30) | Rand-/Nichtmanifoldkanten 0 | Körper 1 | Volumen 2726.4 mm3
+08_Rastprobe_Unterschale.stl          ( 34.00,  26.00, 17.00) | Rand-/Nichtmanifoldkanten 0 | Körper 1 | Volumen 6837.7 mm3
+09_Rastprobe_Deckel.stl               ( 34.00,  34.40, 14.60) | Rand-/Nichtmanifoldkanten 0 | Körper 1 | Volumen 3760.6 mm3
+
+CGAL-Kollisionsprüfung (montiert, Nennmaße):
+01_Akkudeckel_Gehaeuse : ausschließlich planer Auflagekontakt z=33, keine Volumenüberschneidung [OK]
+02_Elektronikdeckel_Gehaeuse : ausschließlich planer Auflagekontakt z=33, keine Volumenüberschneidung [OK]
+03_Deckel_untereinander : keine Volumenüberschneidung [OK]
+04_Akkudeckel_Halter : keine Volumenüberschneidung [OK]
+05_Elektronikdeckel_Platinen : keine Volumenüberschneidung [OK]
+06_Federweg_Akkufach : keine Volumenüberschneidung [OK]
+07_Federweg_Elektronik : keine Volumenüberschneidung [OK]
+08_Rastprobe_montiert : ausschließlich planer Auflagekontakt z=17, keine Volumenüberschneidung [OK]
+09_Traeger_Grundkoerper : keine Volumenüberschneidung [OK]
+10_Stirnplatte_Grundkoerper : keine Volumenüberschneidung [OK]
+11_Halter_Grundkoerper : keine Volumenüberschneidung [OK]
+12_Wandler_Grundkoerper : keine Volumenüberschneidung [OK]
+
+Federweg-Tests: Translation der Zungen um 0,65 mm nach innen als vereinfachte Freiraumkontrolle. Keine elastische Simulation, kein Festigkeits-, Druck- oder Dauertest. Physische Rastprobe vor Einsatz erforderlich.
